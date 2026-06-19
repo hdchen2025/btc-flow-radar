@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BTC Flow Radar — Bitcoin Exchange Address Tracker</title>
+  <meta name="description" content="Track Bitcoin exchange addresses, monitor large transfers, and visualize fund flows in real-time.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛰️</text></svg>">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <span class="logo">🛰️</span>
+    <h1>BTC Flow Radar</h1>
+    <div class="search-bar">
+      <input type="text" id="search-input" placeholder="Paste BTC address to lookup..." spellcheck="false" />
+      <button class="btn btn-primary" id="search-btn">🔍 Search</button>
+    </div>
+    <div class="btc-price-badge" id="btc-price">BTC: Loading...</div>
+  </header>
+
+  <!-- Tabs -->
+  <nav class="tabs">
+    <button class="tab-btn active" data-tab="dashboard">📊 Exchange Dashboard</button>
+    <button class="tab-btn" data-tab="whale">🐋 Large Transfers</button>
+    <button class="tab-btn" data-tab="flow">🌊 Fund Flow</button>
+    <button class="tab-btn" data-tab="lookup">🔎 Address Lookup</button>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- Exchange Dashboard -->
+    <div class="tab-content active" id="tab-dashboard">
+      <!-- Populated by dashboard.js -->
+    </div>
+
+    <!-- Whale Alert -->
+    <div class="tab-content" id="tab-whale">
+      <!-- Populated by whale-alert.js -->
+    </div>
+
+    <!-- Fund Flow -->
+    <div class="tab-content" id="tab-flow">
+      <!-- Populated by flow-chart.js -->
+    </div>
+
+    <!-- Address Lookup -->
+    <div class="tab-content" id="tab-lookup">
+      <p class="muted center">Use the search box above to look up a Bitcoin address.</p>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    Data: <span id="footer-source">mempool.space</span> ·
+    Updated: <span id="footer-updated">—</span> ·
+    <a href="https://github.com/hdchen2025/btc-flow-radar" target="_blank">GitHub</a>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/exchanges.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/lookup.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/whale-alert.js"></script>
+  <script src="js/flow-chart.js"></script>
+</body>
+</html>
